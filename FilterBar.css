@@ -1,0 +1,71 @@
+.filterbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  background: #fff;
+  border-radius: 14px;
+  padding: 1rem 1.2rem;
+  border: 1px solid #e8eaf0;
+}
+
+.filterbar__cats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.filterbar__btn {
+  padding: 7px 16px;
+  border-radius: 20px;
+  border: 1.5px solid #e0e2ea;
+  background: transparent;
+  font-size: 13px;
+  font-weight: 500;
+  font-family: 'DM Sans', sans-serif;
+  color: #555;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.filterbar__btn:hover {
+  border-color: #378ADD;
+  color: #378ADD;
+}
+
+.filterbar__btn--active {
+  background: #1a2d5a;
+  border-color: #1a2d5a;
+  color: #fff;
+}
+
+.filterbar__sort {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.filterbar__sort-label {
+  font-size: 13px;
+  color: #888;
+  white-space: nowrap;
+}
+
+.filterbar__select {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 13px;
+  padding: 7px 12px;
+  border-radius: 8px;
+  border: 1.5px solid #e0e2ea;
+  background: #fff;
+  color: #1a1a2e;
+  cursor: pointer;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.filterbar__select:focus {
+  border-color: #378ADD;
+}
